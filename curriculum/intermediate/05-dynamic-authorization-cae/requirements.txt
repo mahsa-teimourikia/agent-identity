@@ -1,4 +1,4 @@
-cryptography>=46,<51
+cryptography>=51.0.1,<52
 opa-python-client>=3,<4
 openfga-sdk>=0.9,<1
 PyJWT[crypto]>=2.9,<3
